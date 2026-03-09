@@ -1,8 +1,6 @@
 # OBI terms used directly by CHMO
-OBI:0000011  # planned process
 OBI:0000070  # assay
 OBI:0000073  # sample preparation for assay
-OBI:0000094  # material processing
 OBI:0000185  # imaging assay
 OBI:0000443  # analyte assay
 #OBI:0200051  # principal components analysis dimensionality reduction
@@ -13,7 +11,6 @@ OBI:0302912  # electroporation
 OBI:0000661  # enzyme-linked immunosorbent assay
 OBI:0000796  # purification objective
 OBI:0000838  # material maintenance
-OBI:0000968  # device
 OBI:0001032  # light emission device
 OBI:0001042  # pump function
 OBI:0001061  # microwave synthesis system
