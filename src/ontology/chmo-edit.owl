@@ -2988,6 +2988,9 @@ Declaration(Class(obo:CHMO_0010024))
 Declaration(Class(obo:CHMO_0010025))
 Declaration(Class(obo:OBCS_0000058))
 Declaration(Class(obo:OBCS_0000059))
+Declaration(Class(obo:OBI_0000094))
+Declaration(Class(obo:OBI_0000968))
+Declaration(Class(obo:OBI_0001042))
 Declaration(ObjectProperty(obo:BFO_0000052))
 Declaration(ObjectProperty(obo:BFO_0000054))
 Declaration(ObjectProperty(obo:BFO_0000056))
@@ -4076,7 +4079,7 @@ AnnotationAssertion(rdfs:label obo:CHMO_0000086 "scanning transmission electron 
 SubClassOf(obo:CHMO_0000086 obo:CHMO_0000073)
 SubClassOf(obo:CHMO_0000086 obo:CHMO_0000080)
 
-# Class: obo:CHMO_0000087 (fluorescence microscopy)
+# Class: obo:CHMO_0000087 (fluorescence microscopy assay)
 
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://orcid.org/0000-0002-0640-0422") obo:IAO_0000115 obo:CHMO_0000087 "Any type of microscopy where the specimen can be made to fluoresce (emit energy as visible light) by illuminating it with light of specific wavelengths. These specimens are called fluorophores.")
 AnnotationAssertion(oboInOwl:hasAlternativeId obo:CHMO_0000087 "FIX:0000123")
@@ -4098,7 +4101,7 @@ AnnotationAssertion(oboInOwl:id obo:CHMO_0000088 "CHMO:0000088")
 AnnotationAssertion(rdfs:label obo:CHMO_0000088 "fluorescence laser scanning microscopy")
 SubClassOf(obo:CHMO_0000088 obo:CHMO_0000087)
 
-# Class: obo:CHMO_0000089 (confocal laser scanning microscopy)
+# Class: obo:CHMO_0000089 (confocal fluorescence microscopy assay)
 
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://doi.org/10.1039/b807581f") obo:IAO_0000115 obo:CHMO_0000089 "Microscopy where the specimen can be made to fluoresce (emit energy as visible light) by scanning a gas (Ar or Kr) laser spot of specific wavelength over its surface and using a spatial pinhole to eliminate out-of-focus fluorescence.")
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0000089 "CLSM")
@@ -4243,7 +4246,7 @@ AnnotationAssertion(oboInOwl:id obo:CHMO_0000101 "CHMO:0000101")
 AnnotationAssertion(rdfs:label obo:CHMO_0000101 "scanning ion microscopy")
 SubClassOf(obo:CHMO_0000101 obo:CHMO_0000097)
 
-# Class: obo:CHMO_0000102 (optical microscopy)
+# Class: obo:CHMO_0000102 (light microscopy assay)
 
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://orcid.org/0000-0002-0640-0422") obo:IAO_0000115 obo:CHMO_0000102 "Microscopy where the specimen is illuminated with visible light and a system of lenses is used to produce an image.")
 AnnotationAssertion(oboInOwl:hasAlternativeId obo:CHMO_0000102 "FIX:0000113")
@@ -22411,7 +22414,7 @@ AnnotationAssertion(oboInOwl:created_by obo:CHMO_0001768 "https://orcid.org/0000
 AnnotationAssertion(oboInOwl:creation_date obo:CHMO_0001768 "2009-05-20T10:29:44Z")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0001768 "CHMO:0001768")
 AnnotationAssertion(rdfs:label obo:CHMO_0001768 "trapping method")
-SubClassOf(obo:CHMO_0001768 obo:OBI_0000011)
+SubClassOf(obo:CHMO_0001768 obo:COB_0000035)
 
 # Class: obo:CHMO_0001769 (laser trapping)
 
@@ -23419,7 +23422,6 @@ SubClassOf(obo:CHMO_0001839 obo:CHMO_0001830)
 # Class: obo:CHMO_0001840 (obo:CHMO_0001840)
 
 AnnotationAssertion(obo:IAO_0000231 obo:CHMO_0001840 obo:IAO_0000227)
-AnnotationAssertion(obo:IAO_0100001 obo:CHMO_0001840 obo:OBI_0000011)
 AnnotationAssertion(owl:deprecated obo:CHMO_0001840 "true"^^xsd:boolean)
 
 # Class: obo:CHMO_0001841 (nuclear magnetic resonance pulse sequence)
@@ -23431,7 +23433,7 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0001841 "NMR pulse sequenc
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0001841 "pulse sequence")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0001841 "CHMO:0001841")
 AnnotationAssertion(rdfs:label obo:CHMO_0001841 "nuclear magnetic resonance pulse sequence")
-SubClassOf(obo:CHMO_0001841 obo:OBI_0000011)
+SubClassOf(obo:CHMO_0001841 obo:COB_0000035)
 SubClassOf(obo:CHMO_0001841 ObjectSomeValuesFrom(obo:BFO_0000118 obo:CHMO_0001842))
 
 # Class: obo:CHMO_0001842 (radio frequency pulse)
@@ -23441,7 +23443,7 @@ AnnotationAssertion(oboInOwl:created_by obo:CHMO_0001842 "https://orcid.org/0000
 AnnotationAssertion(oboInOwl:creation_date obo:CHMO_0001842 "2009-05-29T01:44:50Z")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0001842 "CHMO:0001842")
 AnnotationAssertion(rdfs:label obo:CHMO_0001842 "radio frequency pulse")
-SubClassOf(obo:CHMO_0001842 obo:OBI_0000011)
+SubClassOf(obo:CHMO_0001842 obo:COB_0000035)
 
 # Class: obo:CHMO_0001843 (bilinear rotation decoupling pulse sequence)
 
@@ -35260,7 +35262,7 @@ SubClassOf(obo:CHMO_0002830 ObjectSomeValuesFrom(obo:OBI_0000299 obo:IAO_0000104
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://orcid.org/0000-0001-5985-7429") obo:IAO_0000115 obo:CHMO_0002831 "A planned process in which materials for an experiment are acquired from an external supplier.")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002831 "CHMO:0002831")
 AnnotationAssertion(rdfs:label obo:CHMO_0002831 "material acquisition")
-SubClassOf(obo:CHMO_0002831 obo:OBI_0000011)
+SubClassOf(obo:CHMO_0002831 obo:COB_0000035)
 
 # Class: obo:CHMO_0002832 (material disposal)
 
@@ -35321,14 +35323,14 @@ SubClassOf(obo:CHMO_0002838 ObjectSomeValuesFrom(obo:OBI_0000299 obo:CHEBI_50795
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://orcid.org/0000-0001-5985-7429") obo:IAO_0000115 obo:CHMO_0002839 "A planned process involving setting up the equipment for another planned process.")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002839 "CHMO:0002839")
 AnnotationAssertion(rdfs:label obo:CHMO_0002839 "planned process setup")
-SubClassOf(obo:CHMO_0002839 obo:OBI_0000011)
+SubClassOf(obo:CHMO_0002839 obo:COB_0000035)
 
 # Class: obo:CHMO_0002840 (planned process startup)
 
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://orcid.org/0000-0001-5985-7429") obo:IAO_0000115 obo:CHMO_0002840 "Part of a planned process where the equipment has been set up and human intervention is required to set the subprocesses going.")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002840 "CHMO:0002840")
 AnnotationAssertion(rdfs:label obo:CHMO_0002840 "planned process startup")
-SubClassOf(obo:CHMO_0002840 obo:OBI_0000011)
+SubClassOf(obo:CHMO_0002840 obo:COB_0000035)
 
 # Class: obo:CHMO_0002841 (planned process adjustment)
 
@@ -35365,7 +35367,7 @@ SubClassOf(obo:CHMO_0002844 obo:CHMO_0002830)
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://orcid.org/0000-0001-5985-7429") obo:IAO_0000115 obo:CHMO_0002845 "A planned process that involves all aspects of dealing with the waste produced in experiments.")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002845 "CHMO:0002845")
 AnnotationAssertion(rdfs:label obo:CHMO_0002845 "waste management")
-SubClassOf(obo:CHMO_0002845 obo:OBI_0000011)
+SubClassOf(obo:CHMO_0002845 obo:COB_0000035)
 
 # Class: obo:CHMO_0002846 (autoclaving)
 
@@ -35856,7 +35858,7 @@ AnnotationAssertion(Annotation(<http://www.w3.org/ns/prov#hadPrimarySource> <htt
 AnnotationAssertion(Annotation(dcterms:source <https://doi.org/10.1351/goldbook.08377>) obo:OMO_0003012 obo:CHMO_0002911 "MAS")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002911 "CHMO:0002911")
 AnnotationAssertion(rdfs:label obo:CHMO_0002911 "magic angle spinning")
-SubClassOf(obo:CHMO_0002911 obo:OBI_0000011)
+SubClassOf(obo:CHMO_0002911 obo:COB_0000035)
 SubClassOf(obo:CHMO_0002911 ObjectSomeValuesFrom(obo:OBI_0000417 obo:CHMO_0002884))
 
 # Class: obo:CHMO_0002912 (figure-of-merit determination)
@@ -36114,7 +36116,7 @@ SubClassOf(obo:CHMO_0010001 ObjectSomeValuesFrom(obo:CHMO_0010017 obo:CHMO_00100
 
 AnnotationAssertion(oboInOwl:id obo:CHMO_0010002 "CHMO:0010002")
 AnnotationAssertion(rdfs:label obo:CHMO_0010002 "material handling technique")
-SubClassOf(obo:CHMO_0010002 obo:OBI_0000011)
+SubClassOf(obo:CHMO_0010002 obo:COB_0000035)
 
 # Class: obo:CHMO_0010003 (protective clothing)
 
@@ -36257,7 +36259,7 @@ SubClassOf(obo:CHMO_0010025 obo:CHMO_0010000)
 
 # Class: obo:MS_1000073 (electrospray ionization)
 
-SubClassOf(obo:MS_1000073 obo:OBI_0000011)
+SubClassOf(obo:MS_1000073 obo:COB_0000035)
 
 
 )

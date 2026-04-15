@@ -10,7 +10,7 @@
 # More information: https://github.com/INCATools/ontology-development-kit/
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH=                a76d0bc7760e704051af976e6688a3ed4d91bb6542d17e5a3556e5e5c1300eeb
+CONFIG_HASH=                989a19181e54aeb42afb2bf0197ef13b2f374aae0903d5988fcc1ab9e9bdc6a2
 
 
 # ----------------------------------------
@@ -446,6 +446,12 @@ $(IMPORTDIR)/chebi_import.owl: $(MIRRORDIR)/chebi.owl
 	@echo "       This rule needs to be overwritten in chmo.Makefile!"
 	@false
 endif # IMP_LARGE=true
+
+## Module for ontology: cob (custom)
+$(IMPORTDIR)/cob_import.owl: $(MIRRORDIR)/cob.owl
+	@echo "ERROR: You have configured cob as a custom module;"
+	@echo "       This rule needs to be overwritten in chmo.Makefile!"
+	@false
 
 endif # IMP=true
 

@@ -1,6 +1,7 @@
 # The following terms were in the OBI module, due to the SLME method's "broad" specificity 
 
 # biology related terms considered out of scope for CHMO
+COB:0000502 # characteristic
 SO:0000001 #  region
 OBI:0001000 # questionnaire
 OBI:0002314 # clinical tumor stage group according to AJCC 7th edition

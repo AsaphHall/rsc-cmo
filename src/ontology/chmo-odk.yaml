@@ -63,4 +63,5 @@ import_group:
     - id: pato
       use_base: true
     - id: cob
+      module_type: custom
       make_base: true

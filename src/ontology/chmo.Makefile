@@ -43,11 +43,29 @@ $(IMPORTDIR)/chebi_import.owl: $(IMPORTDIR)/chebi_terms.txt
 ## We need to use the ODK default ROBOT 'extract' method plus 'filter' in here to remove out-of-scope terms that 
 ## get also pulled in. And we remove the NCBITaxon intermediates between OBI:organism and NCBITaxon:Homo Sapiens.
 
-$(IMPORTDIR)/obi_import.owl: $(IMPORTDIR)/obi_terms.txt
+$(IMPORTDIR)/obi_import.owl:
 	if [ $(IMP) = true ]; then $(ROBOT) query -i $< --update ../sparql/preprocess-module.ru \
-		extract -T $(IMPORTDIR)/obi_terms.txt --copy-ontology-annotations true --force true \
+		extract -T $(IMPORTDIR)/obi_terms.txt  --copy-ontology-annotations true --force true \
 		    --individuals include --method BOT \
 		remove --term OBI:0100026 --select "descendants" --exclude-term NCBITaxon:9606 \
 		remove -T $(IMPORTDIR)/obi_terms_to_remove.txt --select "self instances descendants" \
 		query --update ../sparql/inject-subset-declaration.ru --update ../sparql/inject-synonymtype-declaration.ru --update ../sparql/postprocess-module.ru \
 		$(ANNOTATE_CONVERT_FILE); fi
+
+
+# Module for ontology: cob
+
+$(IMPORTDIR)/cob_import.owl: $(MIRRORDIR)/cob.owl $(IMPORTDIR)/cob_terms.txt \
+			   $(IMPORTSEED) | all_robot_plugins
+	$(ROBOT) annotate --input $< --remove-annotations \
+		 odk:normalize --add-source true \
+		 extract --term-file $(IMPORTDIR)/cob_terms.txt $(T_IMPORTSEED) \
+		         --force true --copy-ontology-annotations true \
+		         --method SUBSET \
+		 remove $(foreach p, $(ANNOTATION_PROPERTIES), --term $(p)) \
+		        --term-file $(IMPORTDIR)/cob_terms.txt $(T_IMPORTSEED) \
+		        --select complement --select annotation-properties \
+		 odk:normalize --base-iri http://purl.obolibrary.org/obo \
+		               --subset-decls true --synonym-decls true \
+		 repair --merge-axiom-annotations true \
+		 $(ANNOTATE_CONVERT_FILE)
