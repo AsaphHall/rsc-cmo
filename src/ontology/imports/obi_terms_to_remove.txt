@@ -2,6 +2,7 @@
 
 # biology related terms considered out of scope for CHMO
 COB:0000502 # characteristic
+COB:0000011 # atom
 SO:0000001 #  region
 OBI:0001000 # questionnaire
 OBI:0002314 # clinical tumor stage group according to AJCC 7th edition

@@ -14202,7 +14202,7 @@ AnnotationAssertion(Annotation(oboInOwl:hasDbXref "http://rock.esc.cam.ac.uk/icp
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0000945 "DRC")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0000945 "CHMO:0000945")
 AnnotationAssertion(rdfs:label obo:CHMO_0000945 "dynamic reaction cell")
-SubClassOf(obo:CHMO_0000945 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0000945 obo:COB_0001300)
 SubClassOf(obo:CHMO_0000945 ObjectSomeValuesFrom(obo:BFO_0000175 obo:CHMO_0000955))
 
 # Class: obo:CHMO_0000946 (optical tweezers)
@@ -14231,7 +14231,7 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0000948 "CCD array")
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0000948 "charge coupled device")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0000948 "CHMO:0000948")
 AnnotationAssertion(rdfs:label obo:CHMO_0000948 "charge-coupled device")
-SubClassOf(obo:CHMO_0000948 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0000948 obo:COB_0001300)
 SubClassOf(obo:CHMO_0000948 ObjectSomeValuesFrom(obo:BFO_0000175 obo:CHMO_0002181))
 
 # Class: obo:CHMO_0000949 (charge-coupled device diffractometer)
@@ -14259,7 +14259,7 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0000951 "atomic force micr
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0000951 "atomic force microscope tip")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0000951 "CHMO:0000951")
 AnnotationAssertion(rdfs:label obo:CHMO_0000951 "atomic force microscopy tip")
-SubClassOf(obo:CHMO_0000951 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0000951 obo:COB_0001300)
 
 # Class: obo:CHMO_0000952 (atomic force microscopy cantilever)
 
@@ -14269,7 +14269,7 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0000952 "AFM lever")
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0000952 "atomic force microscope cantilever")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0000952 "CHMO:0000952")
 AnnotationAssertion(rdfs:label obo:CHMO_0000952 "atomic force microscopy cantilever")
-SubClassOf(obo:CHMO_0000952 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0000952 obo:COB_0001300)
 
 # Class: obo:CHMO_0000953 (microscope)
 
@@ -14587,7 +14587,7 @@ SubClassOf(obo:CHMO_0000986 obo:CHMO_0000994)
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://orcid.org/0000-0001-5985-7429") Annotation(<http://www.w3.org/ns/prov#hadPrimarySource> <https://doi.org/10.1351/goldbook.C00793>) obo:IAO_0000115 obo:CHMO_0000987 "A device that has the form of a tube with a diameter of less than a millimetre and hosts the stationary bed in chromatography.")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0000987 "CHMO:0000987")
 AnnotationAssertion(rdfs:label obo:CHMO_0000987 "capillary column")
-SubClassOf(obo:CHMO_0000987 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0000987 obo:COB_0001300)
 
 # Class: obo:CHMO_0000988 (chromatography paper)
 
@@ -14662,7 +14662,7 @@ SubClassOf(obo:CHMO_0000996 obo:CHMO_0000995)
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://orcid.org/0000-0001-5985-7429") obo:IAO_0000115 obo:CHMO_0000997 "A piece of apparatus that has the form of a tube with a diameter between 5 to 50 mm and hosts the stationary bed in chromatography.")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0000997 "CHMO:0000997")
 AnnotationAssertion(rdfs:label obo:CHMO_0000997 "chromatography column")
-SubClassOf(obo:CHMO_0000997 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0000997 obo:COB_0001300)
 
 # Class: obo:CHMO_0000998 (obo:CHMO_0000998)
 
@@ -15204,7 +15204,7 @@ SubClassOf(obo:CHMO_0001053 obo:OBI_0000968)
 AnnotationAssertion(Annotation(<http://www.w3.org/ns/prov#hadPrimarySource> <https://doi.org/10.1351/goldbook.E01938>) Annotation(<http://www.w3.org/ns/prov#wasInfluencedBy> <ISBN:9780470516348>) obo:IAO_0000115 obo:CHMO_0001054 "A device that applies an electric field in order to select ions that have the same kinetic energy from an ion beam.")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0001054 "CHMO:0001054")
 AnnotationAssertion(rdfs:label obo:CHMO_0001054 "electric sector")
-SubClassOf(obo:CHMO_0001054 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0001054 obo:COB_0001300)
 
 # Class: obo:CHMO_0001055 (double-focusing mass spectrometer)
 
@@ -15301,7 +15301,7 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0001065 "AFM probe")
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0001065 "atomic force microscope probe")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0001065 "CHMO:0001065")
 AnnotationAssertion(rdfs:label obo:CHMO_0001065 "atomic force microscopy probe")
-SubClassOf(obo:CHMO_0001065 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0001065 obo:COB_0001300)
 
 # Class: obo:CHMO_0001066 (incident photon conversion efficiency spectrum)
 
@@ -27029,7 +27029,7 @@ AnnotationAssertion(oboInOwl:created_by obo:CHMO_0002126 "https://orcid.org/0000
 AnnotationAssertion(oboInOwl:creation_date obo:CHMO_0002126 "2009-07-08T04:13:06Z")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002126 "CHMO:0002126")
 AnnotationAssertion(rdfs:label obo:CHMO_0002126 "amplifier")
-SubClassOf(obo:CHMO_0002126 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0002126 obo:COB_0001300)
 
 # Class: obo:CHMO_0002127 (patch-clamp amplifier)
 
@@ -27500,7 +27500,7 @@ AnnotationAssertion(oboInOwl:created_by obo:CHMO_0002166 "https://orcid.org/0000
 AnnotationAssertion(oboInOwl:creation_date obo:CHMO_0002166 "2009-07-15T01:19:11Z")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002166 "CHMO:0002166")
 AnnotationAssertion(rdfs:label obo:CHMO_0002166 "autoclave")
-SubClassOf(obo:CHMO_0002166 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0002166 obo:COB_0001300)
 
 # Class: obo:CHMO_0002167 (polyol method)
 
@@ -27702,7 +27702,7 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0002181 "charge coupled de
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0002181 "charge-coupled device (CCD) digital camera")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002181 "CHMO:0002181")
 AnnotationAssertion(rdfs:label obo:CHMO_0002181 "charge-coupled-device camera")
-SubClassOf(obo:CHMO_0002181 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0002181 obo:COB_0001300)
 
 # Class: obo:CHMO_0002182 (electron-multiplying charge-coupled device)
 
@@ -28438,7 +28438,7 @@ AnnotationAssertion(oboInOwl:created_by obo:CHMO_0002244 "https://orcid.org/0000
 AnnotationAssertion(oboInOwl:creation_date obo:CHMO_0002244 "2009-08-05T11:58:48Z")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002244 "CHMO:0002244")
 AnnotationAssertion(rdfs:label obo:CHMO_0002244 "detector")
-SubClassOf(obo:CHMO_0002244 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0002244 obo:COB_0001300)
 
 # Class: obo:CHMO_0002245 (charge-coupled-device detector)
 
@@ -32511,7 +32511,7 @@ AnnotationAssertion(oboInOwl:created_by obo:CHMO_0002579 "https://orcid.org/0000
 AnnotationAssertion(oboInOwl:creation_date obo:CHMO_0002579 "2009-11-03T05:37:59Z")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002579 "CHMO:0002579")
 AnnotationAssertion(rdfs:label obo:CHMO_0002579 "autosampler")
-SubClassOf(obo:CHMO_0002579 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0002579 obo:COB_0001300)
 
 # Class: obo:CHMO_0002580 (colorimetric test)
 
@@ -35222,7 +35222,7 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0002826 "Dean-Stark conden
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:CHMO_0002826 "Dean-Stark trap")
 AnnotationAssertion(oboInOwl:id obo:CHMO_0002826 "CHMO:0002826")
 AnnotationAssertion(rdfs:label obo:CHMO_0002826 "Dean-Stark apparatus")
-SubClassOf(obo:CHMO_0002826 obo:OBI_0000968)
+SubClassOf(obo:CHMO_0002826 obo:COB_0001300)
 
 # Class: obo:CHMO_0002827 (weighing)
 
